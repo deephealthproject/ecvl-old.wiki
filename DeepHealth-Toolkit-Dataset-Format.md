@@ -62,7 +62,7 @@ images:
 # values can be an array with a positional correspondence with the features array...
   - location: image_path_and_name_1
     label: class_b
-    values: [value_1, null, value_3]
+    values: [value_1, null, value_3, null]
 
 # ... or the class index (integer) wrt the classes array
 # ... or a dictionary with the name of the feature coupled with its value
