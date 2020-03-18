@@ -94,7 +94,7 @@ images:
 ## Split
 
 In the split section you can specify how to divide the data.
-This dictonary lists the indexes of the images to be used in three different phases (training, validation and test).
+This dictionary lists the indexes of the images to be used in three different phases (training, validation and test).
 
 ```yaml
 # Split (optional) is a dictionary with three arrays called
