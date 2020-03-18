@@ -35,7 +35,7 @@ For classification tasks, the generator expects a directory structure where the 
 ```
 
 ### Example:
-```
+```cpp
 #include "ecvl/dataset_generator.h"
 using namespace ecvl;
 int main()
@@ -174,7 +174,7 @@ In 2, 3, 5, 6, suffix or extension must be specified when calling the constructo
 In 4, 5, 6, no splits will be added to the dataset.
 
 ### Example:
-```
+```cpp
 #include "ecvl/dataset_generator.h"
 using namespace ecvl;
 int main()
